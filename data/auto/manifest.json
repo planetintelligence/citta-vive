@@ -1,14 +1,14 @@
 {
- "generato": "2026-10-20T10:11:26Z",
- "generato_giorno": "2026-10-12",
+ "generato": "2026-11-12T15:23:08Z",
+ "generato_giorno": "2026-11-12",
  "serie": [
   {
    "file": "aria.json",
    "titolo": "Biossido di azoto nelle capitali europee",
    "fonte": "Eurostat, ENV_AIR_NO2 (statistiche sperimentali)",
    "url": "https://ec.europa.eu/eurostat/databrowser/product/page/ENV_AIR_NO2",
-   "ultimo_periodo": "2026-08",
-   "fonte_aggiornata": "2026-09-16",
+   "ultimo_periodo": "2026-09",
+   "fonte_aggiornata": "2026-10-13",
    "assenti": [
     "Barcellona",
     "Milano",
@@ -20,8 +20,8 @@
    "titolo": "Decessi settimanali e scarto dall'atteso",
    "fonte": "Eurostat, DEMO_R_MWK3_T e DEMO_R_MWK2_TS",
    "url": "https://ec.europa.eu/eurostat/databrowser/product/page/DEMO_R_MWK3_T",
-   "ultimo_periodo": "2026-W28",
-   "fonte_aggiornata": "2026-09-16",
+   "ultimo_periodo": "2026-W41",
+   "fonte_aggiornata": "2026-11-11",
    "assenti": [
     "Londra"
    ]
